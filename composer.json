@@ -1,0 +1,19 @@
+{
+    "name": "thiagomagano/clima",
+    "description": "CLI simples para buscar clima em uma cidade.",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "ClimaApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Thiago Magano",
+            "email": "thiagomagano1993@outlook.com"
+        }
+    ]
+}
